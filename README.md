@@ -45,6 +45,10 @@ Outside of development, I'm a **student and competitive gamer**. You'll probably
 
 ## Projects
 
+### **Creator & Developer of [Uta](https://utahelper.vercel.app/)**
+
+Built in **2026**, **__Uta__** is a **YouTube utility platform for retrieving video metadata, previewing and downloading thumbnails, and converting locally uploaded media files directly in the browser.** Built with SvelteKit, TypeScript, Tailwind CSS, and Skeleton UI, it integrates the YouTube Data API v3 with an oEmbed fallback for video information, alongside customizable thumbnail processing with support for multiple resolutions, dimensions, and image formats. Uta also features browser-based video conversion and audio extraction, with configurable output formats and quality settings.
+
 ### **Creator & Developer of [Spotify Activity Card](https://github.com/quehole/spotify-activity)**
 
 Built in **2026**, **__Spotify Activity Card__** is a **live Spotify listening activity card that displays currently playing tracks, artists, album artwork, and playback progress directly on GitHub profiles. Powered by Discord presence through Lanyard, it dynamically generates high-quality PNG cards using Node.js, Sharp, and Resvg, with automatic content-based sizing and real-time updates.**
