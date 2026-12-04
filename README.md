@@ -19,7 +19,7 @@
 &nbsp;&nbsp;
 <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr">
   <img
-    src="https://spotify-activity-mu.vercel.app/api/spotify?v=1796378324"
+    src="https://spotify-activity-mu.vercel.app/api/spotify?v=1796409798"
     width="300"
     height="154"
     alt="Spotify Listening Activity">
