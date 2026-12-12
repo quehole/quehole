@@ -1,30 +1,13 @@
 <div align="center">
 
 # Abdullah
-### `@quehole`
 
-**Developer · Student · Gamer**
+**`@quehole` · Developer · Student · Gamer**
 
-Building web applications, useful tools, Discord systems, and experiments.
+I build web applications, integrations, Discord tools, and small utilities.
 
-<br>
-
-<a href="https://quefolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-DC5F00?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio">
-</a>
-<a href="https://github.com/quehole?tab=repositories">
-  <img src="https://img.shields.io/badge/GitHub-Repositories-242424?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories">
-</a>
-
-<br><br>
-
-<a href="https://discord.com/users/794143054117601310">
-  <img src="https://lanyard.cnrad.dev/api/794143054117601310?hideTimestamp=true&idleMessage=I've%20got%20nothing%20to%20do!!" width="300" alt="Discord status">
-</a>
-&nbsp;
-<a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr">
-  <img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797040206" width="300" alt="Spotify listening activity">
-</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-quefolio.vercel.app-DC5F00?style=for-the-badge)](https://quefolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-REPOSITORIES-242424?style=for-the-badge&logo=github)](https://github.com/quehole?tab=repositories)
 
 </div>
 
@@ -32,34 +15,59 @@ Building web applications, useful tools, Discord systems, and experiments.
 
 ## About
 
-I'm Abdullah, a self-taught developer interested in how software works — from the interface people use to the systems and integrations behind it.
+I'm a self-taught developer interested in building things that are useful, well put together, and worth understanding under the hood.
 
-Most of my work revolves around:
+My work mostly sits around:
 
-- **Web development** — applications, interfaces, and browser-based utilities.
-- **APIs & integrations** — connecting services, handling data, and building around platform APIs.
-- **Automation & tools** — scripts, Discord bots, and small utilities that solve specific problems.
-- **Cybersecurity** — learning how systems behave, where they break, and how to make them more reliable.
+- **Web development** — responsive interfaces, web applications, and browser-based utilities.
+- **Backend & integrations** — Node.js services, APIs, data handling, and platform integrations.
+- **Automation & tooling** — Discord bots, scripts, and developer-focused utilities.
+- **Cybersecurity** — exploring how software and systems work, and how they can be made more secure.
 
-Outside of coding, I'm a student and competitive gamer. I also follow gaming, esports, and the occasional rabbit hole that turns into a side project.
+Away from development, I'm a student with a strong interest in gaming, competitive play, and esports.
 
 ## Selected work
 
-A few projects I've spent time building:
+A selection of projects. The portfolio has the full project list, write-ups, experiments, and case files.
 
-| Project | What it is |
-| --- | --- |
-| [UTA](https://utahelper.vercel.app/) | A YouTube utility platform for video metadata, thumbnail workflows, and browser-based tools for locally selected media. |
-| [Spotify Activity Card](https://github.com/quehole/spotify-activity) | A dynamic GitHub profile card that renders Spotify listening activity using Discord presence data. |
-| [GraphGarden](https://github.com/quehole/GraphGarden) | A Python CLI experiment for generating a GitHub contribution-style graph. Generated activity is synthetic, not a record of real work. |
-| [FINDA](https://finda-store.vercel.app/) | A storefront project with a distinct product-focused design. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://utahelper.vercel.app/">UTA</a></strong><br>
+      <sub>WEB UTILITY · SVELTEKIT · TYPESCRIPT</sub>
+      <p>A YouTube utility platform for URL parsing, video metadata, and thumbnail previews, alongside browser-based tools for files selected locally.</p>
+      <a href="https://github.com/quehole/uta">Source ↗</a> · <a href="https://utahelper.vercel.app/">Live ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/quehole/spotify-activity">Spotify Activity Card</a></strong><br>
+      <sub>NODE.JS · SVG · SHARP · RESVG</sub>
+      <p>A serverless image endpoint that reads Discord presence and renders a dynamic Spotify listening card as a PNG.</p>
+      <a href="https://github.com/quehole/spotify-activity">Source ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/quehole/GraphGarden">GraphGarden</a></strong><br>
+      <sub>PYTHON · CLI · GIT</sub>
+      <p>A command-line experiment for generating a GitHub contribution-style graph. Its generated activity is synthetic and is not a record of actual work.</p>
+      <a href="https://github.com/quehole/GraphGarden">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://finda-store.vercel.app/">FINDA</a></strong><br>
+      <sub>STOREFRONT · UI DESIGN</sub>
+      <p>A storefront concept focused on product presentation, with a distinct orange, dark, and beige visual identity.</p>
+      <a href="https://finda-store.vercel.app/">Live ↗</a>
+    </td>
+  </tr>
+</table>
 
-**More projects, experiments, case files, and background:**  
-[quefolio.vercel.app](https://quefolio.vercel.app)
+<div align="center">
 
-## Technologies
+**[Explore the full portfolio →](https://quefolio.vercel.app)**
 
-These are tools and technologies I've worked with or explored. The mix changes as I build and learn.
+</div>
+
+## Tools I use
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
@@ -80,29 +88,18 @@ These are tools and technologies I've worked with or explored. The mix changes a
 
 <div align="center">
 
-<img height="165" src="https://readme-stats-github.pages.dev/api?username=quehole&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics">
-<img height="165" src="https://readme-stats-github.pages.dev/api/top-langs?username=quehole&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-
-<br>
-
-<img src="https://img.shields.io/github/followers/quehole?style=flat-square&label=Followers" alt="GitHub followers">
-<img src="https://img.shields.io/github/stars/quehole?style=flat-square&label=Stars" alt="GitHub stars">
-<img src="https://komarev.com/ghpvc/?username=quehole&style=flat-square&label=Profile%20views" alt="Profile views">
+<img src="https://readme-stats-github.pages.dev/api?username=quehole&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub statistics">
 
 </div>
 
-## Elsewhere
+## Find me
 
 <div align="center">
 
-<a href="https://discord.com/users/794143054117601310"><img src="https://img.shields.io/badge/Discord-quehole-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://www.instagram.com/queholes"><img src="https://img.shields.io/badge/Instagram-queholes-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.youtube.com/@quehole"><img src="https://img.shields.io/badge/YouTube-quehole-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://twitch.tv/quehole"><img src="https://img.shields.io/badge/Twitch-quehole-9146FF?style=flat-square&logo=twitch&logoColor=white" alt="Twitch"></a>
-<a href="mailto:quehole13@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-777777?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-
-<br><br>
-
-**Portfolio:** [quefolio.vercel.app](https://quefolio.vercel.app) · **Email:** [quehole13@gmail.com](mailto:quehole13@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-quehole-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/794143054117601310)
+[![Instagram](https://img.shields.io/badge/Instagram-queholes-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/queholes)
+[![YouTube](https://img.shields.io/badge/YouTube-quehole-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@quehole)
+[![Twitch](https://img.shields.io/badge/Twitch-quehole-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://twitch.tv/quehole)
+[![Email](https://img.shields.io/badge/Email-Contact-777777?style=flat-square&logo=gmail&logoColor=white)](mailto:quehole13@gmail.com)
 
 </div>
