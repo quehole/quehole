@@ -7,7 +7,7 @@
 
 <a href="https://discord.com/users/794143054117601310"><img src="https://lanyard.cnrad.dev/api/794143054117601310?hideTimestamp=true&idleMessage=I've%20got%20nothing%20to%20do!!" width="300" alt="Discord Status"></a>
 &nbsp;&nbsp;
-<a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797040206" width="300" height="154" alt="Spotify Listening Activity"></a>
+<a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797091629" width="300" height="154" alt="Spotify Listening Activity"></a>
 
 <p align="center">
   <a href="https://quefolio.vercel.app"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Explore_the_website-F97316?style=for-the-badge&labelColor=1A1A1D&logo=vercel&logoColor=white" alt="Visit my portfolio" height="42"></a>
