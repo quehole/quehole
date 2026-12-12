@@ -29,26 +29,7 @@ I'm a developer who enjoys turning ideas into useful things, from web applicatio
 
 ## Tech Stack
 
-**Languages & Web**
-
-<img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-555555?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-555555?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/SvelteKit-555555?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit">
-
-**Runtime, Data & Tools**
-
-<img src="https://img.shields.io/badge/Node.js-555555?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Discord.js-555555?style=flat-square&logo=discord&logoColor=white" alt="Discord.js">
-<img src="https://img.shields.io/badge/PostgreSQL-555555?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Git-555555?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-555555?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Vercel-555555?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Docker-555555?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub%20Actions-555555?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+JavaScript · TypeScript · Python · SvelteKit · Node.js · Discord.js · Tailwind CSS · PostgreSQL · Git
 
 <div align="center">
 
