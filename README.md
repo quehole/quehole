@@ -21,11 +21,11 @@ I'm a developer who enjoys turning ideas into useful things, from web applicatio
 
 ## Projects
 
-- **[Uta](https://utahelper.vercel.app/)** — YouTube metadata, thumbnail tools, and browser-based media utilities. *SvelteKit · TypeScript*
-- **[Spotify Activity Card](https://github.com/quehole/spotify-activity)** — Dynamic Spotify listening cards for GitHub profiles. *Node.js · Sharp · Resvg*
-- **[Fluxbox](https://szh-mail.vercel.app)** — Temporary email and SMS inbox platform. *Originally SZH Mail*
-- **FINDA** — General-purpose online store for everyday essentials, DIY products, and games. *Founder & Owner*
-- **SZH Development** — Digital services focused on cybersecurity, social growth, and custom development. *Owner*
+- **[Uta](https://utahelper.vercel.app/)**: YouTube metadata, thumbnail tools, and browser-based media utilities. *SvelteKit · TypeScript*
+- **[Spotify Activity Card](https://github.com/quehole/spotify-activity)**: Dynamic Spotify listening cards for GitHub profiles. *Node.js · Sharp · Resvg*
+- **[Fluxbox](https://szh-mail.vercel.app)**: Temporary email and SMS inbox platform. *Originally SZH Mail*
+- **FINDA**: General-purpose online store for everyday essentials, DIY products, and games. *Founder & Owner*
+- **SZH Development**: Digital services focused on cybersecurity, social growth, and custom development. *Owner*
 
 [Explore more projects and case files on my portfolio →](https://quefolio.vercel.app)
 
