@@ -35,11 +35,21 @@ JavaScript · TypeScript · Python · SvelteKit · Node.js · Discord.js · Tail
 
 ## GitHub Statistics
 
-<img src="https://img.shields.io/github/followers/quehole?style=flat-square&label=Followers" alt="Followers">
-<img src="https://img.shields.io/github/stars/quehole?style=flat-square&label=Stars" alt="Stars">
+<p align="center">
+  <img src="https://img.shields.io/github/followers/quehole?style=flat-square&label=Followers" alt="Followers">
+  <img src="https://img.shields.io/github/stars/quehole?style=flat-square&label=Stars" alt="Stars">
+</p>
 
-<img src="https://readme-stats-github.pages.dev/api?username=quehole&theme=dark&hide_border=true" alt="GitHub statistics">
-<img src="https://readme-stats-github.pages.dev/api/top-langs?username=quehole&theme=dark&hide_border=true" alt="Most used languages">
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://readme-stats-github.pages.dev/api?username=quehole&theme=dark&hide_border=true" alt="GitHub statistics" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="https://readme-stats-github.pages.dev/api/top-langs?username=quehole&theme=dark&hide_border=true" alt="Most used languages" width="100%">
+    </td>
+  </tr>
+</table>
 
 ## Connect
 
