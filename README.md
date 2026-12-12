@@ -9,7 +9,9 @@
 &nbsp;&nbsp;
 <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797040206" width="300" height="154" alt="Spotify Listening Activity"></a>
 
-<a href="https://quefolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore%20my%20website-DC5F00?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<p align="center">
+  <a href="https://quefolio.vercel.app"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Explore_the_website-F97316?style=for-the-badge&labelColor=1A1A1D&logo=vercel&logoColor=white" alt="Visit my portfolio" height="42"></a>
+</p>
 
 </div>
 
@@ -38,6 +40,7 @@ JavaScript · TypeScript · Python · SvelteKit · Node.js · Discord.js · Tail
 <p align="center">
   <img src="https://img.shields.io/github/followers/quehole?style=flat-square&label=Followers" alt="Followers">
   <img src="https://img.shields.io/github/stars/quehole?style=flat-square&label=Stars" alt="Stars">
+  <img src="https://komarev.com/ghpvc/?username=quehole&style=flat-square&color=F97316&label=Profile+Views" alt="Profile views">
 </p>
 
 <table>
