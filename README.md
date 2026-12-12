@@ -1,6 +1,6 @@
 <div align="center">
 
-## Mohammad Abdullah
+## Abdullah Al Masud
 ### 𝗙𝘂𝗹𝗹-𝗦𝘁𝗮𝗰𝗸 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿
 
 **Web Development · Discord Bots · Automation · Custom Tools**
