@@ -11,7 +11,7 @@
       <a href="https://discord.com/users/794143054117601310"><img src="https://lanyard.cnrad.dev/api/794143054117601310?hideTimestamp=true&idleMessage=I've%20got%20nothing%20to%20do!!" width="300" height="154" alt="Discord Status"></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797348563" width="300" height="154" alt="Spotify Listening Activity"></a>
+      <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797349000" width="300" height="154" alt="Spotify Listening Activity"></a>
     </td>
   </tr>
 </table>
