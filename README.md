@@ -9,7 +9,7 @@
   <a href="https://discord.com/users/794143054117601310"><img src="https://lanyard.cnrad.dev/api/794143054117601310?hideTimestamp=true&idleMessage=I've%20got%20nothing%20to%20do!!" width="300" height="150" alt="Discord Status"></a>
 </p>
 <p align="center">
-  <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify?v=1797350800" width="480" height="150" alt="Spotify Listening Activity"></a>
+  <a href="https://open.spotify.com/user/6kko55cnc7uj7uw017830ddjr"><img src="https://spotify-activity-mu.vercel.app/api/spotify" width="480" height="150" alt="Spotify Listening Activity"></a>
 </p>
 
 <p align="center">
