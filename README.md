@@ -22,15 +22,62 @@
 
 I'm a developer who enjoys turning ideas into useful things, from web applications and Discord bots to automation and custom tools. Always experimenting, learning, and exploring how things work. Outside of development, I'm a student and competitive gamer.
 
-## Projects
+## Selected projects
 
-- **[Uta](https://utahelper.vercel.app/)**: YouTube metadata, thumbnail tools, and browser-based media utilities. *SvelteKit · TypeScript*
-- **[Spotify Activity Card](https://github.com/quehole/spotify-activity)**: Dynamic Spotify listening cards for GitHub profiles. *Node.js · Sharp · Resvg*
-- **[Fluxbox](https://szh-mail.vercel.app)**: Temporary email and SMS inbox platform. *Originally SZH Mail*
-- **FINDA**: General-purpose online store for everyday essentials, DIY products, and games. *Founder & Owner*
-- **SZH Development**: Digital services focused on cybersecurity, social growth, and custom development. *Owner*
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://utahelper.vercel.app/">Uta</a></h3>
+<img src="https://img.shields.io/badge/WEB_APPLICATION-161B22?style=flat-square" alt="Web application">
+<p>A YouTube utility platform for metadata lookup, thumbnail retrieval, and browser-based media tools.</p>
+<p>
+<img src="https://img.shields.io/badge/SvelteKit-161B22?style=flat-square&amp;logo=svelte&amp;logoColor=FF3E00" alt="SvelteKit">
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript">
+</p>
+<p><a href="https://utahelper.vercel.app/">Live site ↗</a> · <a href="https://github.com/quehole/uta">Repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/quehole/spotify-activity">Spotify Activity</a></h3>
+<img src="https://img.shields.io/badge/API_AND_INTEGRATION-161B22?style=flat-square" alt="API and integration">
+<p>A dynamic Spotify activity card that displays listening activity on GitHub profiles using live data and SVG rendering.</p>
+<p>
+<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=339933" alt="Node.js">
+<img src="https://img.shields.io/badge/Sharp-161B22?style=flat-square" alt="Sharp">
+<img src="https://img.shields.io/badge/Resvg-161B22?style=flat-square" alt="Resvg">
+</p>
+<p><a href="https://spotify-activity-mu.vercel.app/api/spotify">Live endpoint ↗</a> · <a href="https://github.com/quehole/spotify-activity">Repository ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://quefolio.vercel.app/">Quefolio</a></h3>
+<img src="https://img.shields.io/badge/PERSONAL_WEBSITE-161B22?style=flat-square" alt="Personal website">
+<p>My personal website, combining my portfolio, projects, interests, gaming, experience, and online presence.</p>
+<p>
+<img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&amp;logo=css3&amp;logoColor=1572B6" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
+</p>
+<p><a href="https://quefolio.vercel.app/">Live site ↗</a> · <a href="https://github.com/quehole/portfolio">Repository ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/quehole/psu-watt-calculator">PSU Watt Calculator</a></h3>
+<img src="https://img.shields.io/badge/WEB_UTILITY-161B22?style=flat-square" alt="Web utility">
+<p>A lightweight PC power supply calculator with CPU and GPU selection for estimating system power requirements.</p>
+<p>
+<img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&amp;logo=css3&amp;logoColor=1572B6" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
+</p>
+<p><a href="https://github.com/quehole/psu-watt-calculator">Repository ↗</a></p>
+</td>
+</tr>
+</table>
 
-[Explore more projects and case files on my portfolio →](https://quefolio.vercel.app)
+<div align="center">
+<br>
+<a href="https://github.com/quehole?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories"></a>
+</div>
 
 ## Tech Stack
 
